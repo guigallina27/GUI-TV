@@ -17,12 +17,26 @@ Rápido, leve e feito para o controle remoto.
 
 ---
 
-## Novidades da versão 1.4.0
+## Novidades da versão 1.5.0
+
+- 🧹 **Continuar assistindo do seu jeito:** segure **OK** no título para remover ou marcar como assistido.
+- 🔁 **Copiar para outro aparelho:** lista, favoritos e progresso passam de um aparelho para outro pela sua rede, com um código. Fica em *Ajustes › Listas*.
+- ❤️ **Organizar favoritos:** escolha a ordem dos canais.
+- ⏰ **Lembrete de programa:** marque no guia e o app avisa 1 minuto antes. Na TV, o aviso aparece com o GUI-TV aberto.
+- 💬 **Legenda externa** em filmes e episódios, por arquivo ou link.
+- 📲 **Enviar do celular para o Chromecast.** Alguns canais e formatos podem não abrir nele.
+- 🚀 **Filmes e séries abrem mais rápido sozinhos** quando a sua lista permite duas ou mais conexões.
+- 🛠️ **Correção:** o app não pede mais cadastro quando ainda há outra lista salva.
+
+<details>
+<summary><b>Versão 1.4.0</b></summary>
 
 - ⚡ **Filmes e episódios já abertos voltam quase na hora:** o app guarda o começo e o índice do vídeo no aparelho.
 - ⏩ **Avançar e continuar** de onde parou esperam menos pelo servidor.
 - 🚀 **Adiantar a abertura de filmes e séries:** opção nova em *Ajustes › Reprodução e preferências*, que começa a ler o vídeo já na tela de detalhes. Vem desligada, porque ocupa uma conexão da sua lista por alguns segundos.
 - 🧈 **Telas mais fluidas na TV:** lista de canais, capas e Início com menos engasgos, inclusive logo depois de atualizar.
+
+</details>
 
 <details>
 <summary><b>Versão 1.3.0</b></summary>
@@ -93,7 +107,7 @@ Rápido, leve e feito para o controle remoto.
 
 ## Sumário
 
-- [Novidades da versão 1.4.0](#novidades-da-versão-140)
+- [Novidades da versão 1.5.0](#novidades-da-versão-150)
 - [Instalação rápida](#instalação-rápida)
 - [Como instalar na TV](#como-instalar-na-tv)
 - [Como instalar no celular](#como-instalar-no-celular)
@@ -184,17 +198,20 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 - Prévia em vídeo do canal na lista (TV), opcional e desligada de fábrica, porque ocupa uma conexão da sua lista.
 - Guia de programação (EPG) em grade, com **catch-up** nos canais que oferecem arquivo.
 - Casamento automático do guia com os canais, mesmo em listas M3U.
+- **Lembrete de programa** marcado direto no guia.
 
 **Filmes e séries**
 - Capa, sinopse, elenco, nota e ano.
 - Temporadas e episódios em ordem, com o código **T1 · E1** em destaque.
-- Continuar de onde parou, começar do início ou marcar como assistido.
+- Continuar de onde parou, começar do início, marcar como assistido ou remover de **Continuar assistindo**.
 - Começo e índice dos últimos vídeos guardados no aparelho, para reabrir quase na hora.
 - Próximo episódio automático, com contagem regressiva.
 - Reprodução aleatória de episódios.
 
 **Player**
 - Faixas de áudio e legenda, proporção da tela e velocidade nos filmes e séries.
+- **Legenda externa** por arquivo ou link, em filmes e episódios.
+- Envio do celular para o **Chromecast**, conforme o formato que a sua lista entrega.
 - **Esticar** e detecção automática de **faixas pretas**, salvos por episódio.
 - **Pular créditos finais**, aprendendo o ponto de cada série.
 - Reconexão automática quando o sinal cai, troca de formato (TS ↔ HLS) e de servidor.
@@ -219,6 +236,8 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 - Perfil infantil e **controle parental com PIN**, bloqueio por categoria e conteúdo adulto oculto por padrão.
 - Busca em tudo (canais, filmes, séries e programação), tolerante a acentos e erros de digitação, inclusive por voz.
 - Várias listas no mesmo aparelho.
+- Favoritos na ordem que você escolher.
+- **Cópia entre aparelhos** da mesma rede: lista, favoritos e progresso, com um código.
 - **Lista excluída guardada por 90 dias:** restaure a lista inteira (servidores, usuário, senha, favoritos e progresso) em *Minhas listas*, ou deixe o app reconhecer quando a mesma lista for cadastrada de novo.
 
 **Feito para TV**
@@ -305,7 +324,9 @@ No fim, o app indica a qualidade máxima recomendada e aponta o gargalo, por exe
 ## Privacidade e segurança
 
 - **Sem cadastro, sem anúncios e sem rastreamento.** O app não envia estatísticas de uso para ninguém.
-- **Usuário e senha ficam só no aparelho**, criptografados com a chave segura do Android (Keystore).
+- **Usuário e senha ficam no aparelho**, criptografados com a chave segura do Android (Keystore). Só saem dele quando você manda:
+  - ao **copiar para outro aparelho**, pela sua rede, criptografados e com um código temporário;
+  - ao **enviar para o Chromecast**, que recebe o endereço do vídeo, e esse endereço costuma conter o acesso à lista.
 - **HTTPS por padrão.** Conexão sem criptografia só com a sua permissão, lista por lista.
 - **PIN do controle parental protegido** e com bloqueio após tentativas erradas.
 - Mensagens de erro e detalhes técnicos **nunca mostram usuário nem senha**.
