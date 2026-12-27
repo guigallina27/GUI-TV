@@ -17,7 +17,30 @@ Rápido, leve e feito para o controle remoto.
 
 ---
 
-## Novidades da versão 1.1.3
+## Novidades da versão 1.2.0
+
+- 📺 **Visual novo para Android TV:** textos maiores, foco do controle bem visível e telas de filmes, séries, busca, guia e ajustes redesenhadas.
+- ▶️ **Player ao vivo novo:** programa atual e próximo, favoritar, canal anterior, qualidade e lista de canais com categorias, tudo em uma barra só.
+- 🎬 **Player de filmes e séries:** o OK sempre abre os controles, com foco dourado.
+- 🎚️ **Qualidades agrupadas:** FHD, HD, SD e H265 do mesmo canal aparecem juntos, e o app lembra a qualidade que você escolheu.
+- 🏠 **Início mais completo:** novidades, canais e séries mesmo para quem acabou de instalar, e **Mais como este** nos filmes.
+- 👥 **Perfis:** troque sem sair do app e mude nome e cor. O controle parental ficou mais rigoroso.
+- 📡 **Reconexão sozinha** quando a internet volta, e a conexão da lista é liberada ao sair do app.
+- 🗓️ **Guia com mais dias** nos canais com arquivo e listas grandes bem mais rápidas.
+- ❤️ **Listas M3U** separam séries em temporadas e mantêm os favoritos quando o usuário ou a senha do link mudam.
+- ✨ **Nova logo.**
+
+<details>
+<summary><b>Versão 1.1.4</b></summary>
+
+- 💾 **Salvar sem testar:** se o servidor da lista estiver fora do ar no momento do cadastro, dá para salvar assim mesmo e o app tenta de novo depois.
+- ✏️ **Botão Editar em Minhas listas:** corrija servidor, usuário, senha ou link sem apagar a lista.
+- 🔄 **Falha ao atualizar o catálogo** agora mostra o motivo e o botão **Tentar de novo**.
+
+</details>
+
+<details>
+<summary><b>Versão 1.1.3</b></summary>
 
 - ♻️ **Lista excluída não perde mais nada:** favoritos, progresso e histórico ficam guardados por **90 dias**. Dá para restaurar a lista inteira em *Minhas listas* ou pelo botão **Restaurar lista excluída**, sem digitar nada de novo.
 - 🔁 **Restauração inteligente:** ao cadastrar de novo a mesma lista (mesmos servidores, usuário e senha), o app pergunta se você quer trazer os dados de volta.
@@ -27,6 +50,8 @@ Rápido, leve e feito para o controle remoto.
 - 📺 Séries voltam ao topo da lista ao trocar de temporada, e o controle remoto não fica mais preso nos campos de texto.
 - 📡 Canais ao vivo reconectam sozinhos quando o servidor encerra a transmissão, e o guia de programação não é mais apagado por uma atualização incompleta.
 - 🛠️ Novo seletor de tipo de lista, TVs só com cabo de rede são aceitas, e várias correções de estabilidade.
+
+</details>
 
 <details>
 <summary><b>Versão 1.1.2</b></summary>
@@ -45,7 +70,7 @@ Rápido, leve e feito para o controle remoto.
 
 ## Sumário
 
-- [Novidades da versão 1.1.3](#novidades-da-versão-113)
+- [Novidades da versão 1.2.0](#novidades-da-versão-120)
 - [Instalação rápida](#instalação-rápida)
 - [Como instalar na TV](#como-instalar-na-tv)
 - [Como instalar no celular](#como-instalar-no-celular)
@@ -131,7 +156,9 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 
 **TV ao vivo**
 - Troca de canal pelas setas, por **CH+ / CH−** ou digitando o número no controle.
-- Volta ao canal anterior, lista lateral de canais e mini-guia sem sair do vídeo.
+- Volta ao canal anterior, lista lateral de canais com categorias e programação sem sair do vídeo.
+- Qualidades do mesmo canal (FHD, HD, SD, H265) agrupadas, com a escolha lembrada.
+- Prévia em vídeo do canal na lista (TV), opcional e desligada de fábrica, porque ocupa uma conexão da sua lista.
 - Guia de programação (EPG) em grade, com **catch-up** nos canais que oferecem arquivo.
 - Casamento automático do guia com os canais, mesmo em listas M3U.
 
@@ -187,7 +214,7 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 </tr>
 <tr>
 <td width="50%"><img src="imagens/tela-filmes.jpg" alt="Catálogo de filmes"><br><sub><b>Filmes:</b> categorias, ordenação e favoritos</sub></td>
-<td width="50%"><img src="imagens/tela-player.jpg" alt="Player com mini-guia"><br><sub><b>Player:</b> mini-guia do canal sem sair do vídeo</sub></td>
+<td width="50%"><img src="imagens/tela-player.jpg" alt="Player ao vivo com ações"><br><sub><b>Player:</b> programa atual, próximo e ações do canal</sub></td>
 </tr>
 </table>
 
@@ -205,9 +232,9 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 
 <br><br>
 
-<img src="imagens/telas-cadastro.jpg" alt="Cadastro da lista no celular e na TV" width="100%">
+<img src="imagens/telas-cadastro.jpg" alt="Cadastro e Início no celular, detalhe do filme na TV" width="100%">
 
-<sub>Abertura e cadastro da lista no celular e na TV</sub>
+<sub>Cadastro da lista e Início no celular; detalhe do filme na TV</sub>
 
 <br><br>
 
