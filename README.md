@@ -17,7 +17,15 @@ Rápido, leve e feito para o controle remoto.
 
 ---
 
-## Novidades da versão 1.3.0
+## Novidades da versão 1.4.0
+
+- ⚡ **Filmes e episódios já abertos voltam quase na hora:** o app guarda o começo e o índice do vídeo no aparelho.
+- ⏩ **Avançar e continuar** de onde parou esperam menos pelo servidor.
+- 🚀 **Adiantar a abertura de filmes e séries:** opção nova em *Ajustes › Reprodução e preferências*, que começa a ler o vídeo já na tela de detalhes. Vem desligada, porque ocupa uma conexão da sua lista por alguns segundos.
+- 🧈 **Telas mais fluidas na TV:** lista de canais, capas e Início com menos engasgos, inclusive logo depois de atualizar.
+
+<details>
+<summary><b>Versão 1.3.0</b></summary>
 
 - 💬 **Erros mais claros:** o app diz o que aconteceu, o que fazer e um **código** (por exemplo, `P-22`) para informar ao suporte.
 - 🩺 **Diagnóstico com conclusão:** o problema aparece no topo e, quando dá para resolver no app, já vem com o botão. Listas M3U também são verificadas.
@@ -26,6 +34,8 @@ Rápido, leve e feito para o controle remoto.
 - 📡 **Volta sozinho:** se a internet do roteador cair e retornar, o canal retoma sem tocar em nada.
 - ⏱️ **Canal que não responde** é avisado em menos de 1 minuto, e o app mostra por que está reconectando.
 - 🔄 **Início avisa** quando a lista não atualizou, e há aviso quando a assinatura está perto de vencer.
+
+</details>
 
 <details>
 <summary><b>Versão 1.2.0</b></summary>
@@ -83,7 +93,7 @@ Rápido, leve e feito para o controle remoto.
 
 ## Sumário
 
-- [Novidades da versão 1.3.0](#novidades-da-versão-130)
+- [Novidades da versão 1.4.0](#novidades-da-versão-140)
 - [Instalação rápida](#instalação-rápida)
 - [Como instalar na TV](#como-instalar-na-tv)
 - [Como instalar no celular](#como-instalar-no-celular)
@@ -179,6 +189,7 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 - Capa, sinopse, elenco, nota e ano.
 - Temporadas e episódios em ordem, com o código **T1 · E1** em destaque.
 - Continuar de onde parou, começar do início ou marcar como assistido.
+- Começo e índice dos últimos vídeos guardados no aparelho, para reabrir quase na hora.
 - Próximo episódio automático, com contagem regressiva.
 - Reprodução aleatória de episódios.
 
@@ -298,6 +309,7 @@ No fim, o app indica a qualidade máxima recomendada e aponta o gargalo, por exe
 - **HTTPS por padrão.** Conexão sem criptografia só com a sua permissão, lista por lista.
 - **PIN do controle parental protegido** e com bloqueio após tentativas erradas.
 - Mensagens de erro e detalhes técnicos **nunca mostram usuário nem senha**.
+- O trecho dos vídeos guardado para abrir mais rápido usa no máximo **256 MB** (ou 10% do espaço livre) e não contém o endereço nem a senha da lista.
 - Relatórios de fechamento inesperado e backups de listas excluídas **ficam só no aparelho**: nada é enviado para fora.
 
 ---
