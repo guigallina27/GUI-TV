@@ -17,7 +17,18 @@ Rápido, leve e feito para o controle remoto.
 
 ---
 
-## Novidades da versão 1.2.0
+## Novidades da versão 1.3.0
+
+- 💬 **Erros mais claros:** o app diz o que aconteceu, o que fazer e um **código** (por exemplo, `P-22`) para informar ao suporte.
+- 🩺 **Diagnóstico com conclusão:** o problema aparece no topo e, quando dá para resolver no app, já vem com o botão. Listas M3U também são verificadas.
+- 📲 **Resumo para o suporte:** QR Code na TV e compartilhar no celular, **sem usuário nem senha**.
+- 🕘 **Erros recentes:** histórico dos últimos 14 dias, com canal, hora e código.
+- 📡 **Volta sozinho:** se a internet do roteador cair e retornar, o canal retoma sem tocar em nada.
+- ⏱️ **Canal que não responde** é avisado em menos de 1 minuto, e o app mostra por que está reconectando.
+- 🔄 **Início avisa** quando a lista não atualizou, e há aviso quando a assinatura está perto de vencer.
+
+<details>
+<summary><b>Versão 1.2.0</b></summary>
 
 - 📺 **Visual novo para Android TV:** textos maiores, foco do controle bem visível e telas de filmes, séries, busca, guia e ajustes redesenhadas.
 - ▶️ **Player ao vivo novo:** programa atual e próximo, favoritar, canal anterior, qualidade e lista de canais com categorias, tudo em uma barra só.
@@ -29,6 +40,8 @@ Rápido, leve e feito para o controle remoto.
 - 🗓️ **Guia com mais dias** nos canais com arquivo e listas grandes bem mais rápidas.
 - ❤️ **Listas M3U** separam séries em temporadas e mantêm os favoritos quando o usuário ou a senha do link mudam.
 - ✨ **Nova logo.**
+
+</details>
 
 <details>
 <summary><b>Versão 1.1.4</b></summary>
@@ -70,7 +83,7 @@ Rápido, leve e feito para o controle remoto.
 
 ## Sumário
 
-- [Novidades da versão 1.2.0](#novidades-da-versão-120)
+- [Novidades da versão 1.3.0](#novidades-da-versão-130)
 - [Instalação rápida](#instalação-rápida)
 - [Como instalar na TV](#como-instalar-na-tv)
 - [Como instalar no celular](#como-instalar-no-celular)
@@ -176,7 +189,7 @@ Vale para Android TV, Google TV, TV Box e Fire TV.
 - Reconexão automática quando o sinal cai, troca de formato (TS ↔ HLS) e de servidor.
 - Áudio AC3, E-AC3, DTS e TrueHD decodificado no próprio app, mesmo em aparelhos sem suporte.
 - Controles na notificação e na tela de bloqueio, e **Picture-in-Picture** no celular.
-- Diagnóstico **"por que não toca?"** com detalhes técnicos, sem mostrar a sua senha.
+- Quando algo não toca, a tela mostra a **causa, o que fazer e um código de erro**, com atalho para o **Diagnóstico**.
 
 **Conexão**
 - **DNS público por HTTPS** (Google, Cloudflare, OpenDNS e Quad9): acha o servidor da sua lista mesmo quando a operadora não encontra ou bloqueia o endereço. Dá para escolher um deles ou usar o DNS do aparelho.
@@ -388,7 +401,8 @@ sha256sum GUI-TV.apk
 <details>
 <summary><b>Um canal não toca</b></summary>
 
-- Use **"Por que não toca?"** no player: o app aponta se o problema é o canal, o servidor, a conta ou o formato.
+- A tela de erro aponta se o problema é a internet, o canal, o servidor, a conta ou o formato, e mostra um **código**, como `P-22`. Informe esse código ao suporte.
+- Em **Ajustes › Diagnóstico**, veja a conclusão, os erros recentes e o **resumo para o suporte** (QR Code na TV, compartilhar no celular), sem usuário nem senha.
 - Aparelhos muito antigos podem não ter decodificador para alguns formatos de vídeo (por exemplo, HEVC/H.265).
 </details>
 
